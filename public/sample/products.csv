@@ -1,0 +1,126 @@
+product_id,product_name,category,subcategory,collection,cost_eur,retail_price_eur,margin_pct,launch_date,weight_kg,is_active
+PRD-1001,Bougie Fleur d'Oranger 180g,Bougies parfumées,Bougie classique,Signature,10.0,47.31,78.9,2023-01-01,1.36,True
+PRD-1002,Bougie Rose de Grasse 180g,Bougies parfumées,Bougie classique,Signature,10.89,36.18,69.9,2023-01-01,0.41,True
+PRD-1003,Bougie Pivoine Sauvage 180g,Bougies parfumées,Bougie classique,Signature,8.73,46.13,81.1,2023-01-01,1.14,True
+PRD-1004,Bougie Jasmin d'Été 180g,Bougies parfumées,Bougie classique,Signature,11.33,34.29,67.0,2023-01-01,1.75,True
+PRD-1005,Bougie Lilas Blanc 180g,Bougies parfumées,Bougie classique,Signature,11.83,36.97,68.0,2023-01-01,0.45,True
+PRD-1006,Bougie Magnolia 180g,Bougies parfumées,Bougie classique,Signature,9.23,38.26,75.9,2023-01-01,1.02,True
+PRD-1007,Bougie Santal des Indes 180g,Bougies parfumées,Bougie classique,Signature,10.23,38.08,73.1,2023-01-01,1.16,True
+PRD-1008,Bougie Cèdre du Liban 180g,Bougies parfumées,Bougie classique,Signature,9.06,38.09,76.2,2023-01-01,0.75,True
+PRD-1009,Bougie Vétiver 180g,Bougies parfumées,Bougie classique,Signature,10.32,44.99,77.1,2023-01-01,0.48,True
+PRD-1010,Bougie Bois de Oud 180g,Bougies parfumées,Bougie classique,Signature,10.56,42.29,75.0,2023-01-01,0.23,True
+PRD-1011,Bougie Patchouli Noir 180g,Bougies parfumées,Bougie classique,Signature,10.93,36.39,70.0,2023-01-01,0.26,True
+PRD-1012,Bougie Figue de Provence 180g,Bougies parfumées,Bougie classique,Signature,12.3,47.52,74.1,2023-01-01,1.48,True
+PRD-1013,Bougie Vanille de Madagascar 180g,Bougies parfumées,Bougie classique,Signature,9.72,35.37,72.5,2023-01-01,1.28,True
+PRD-1014,Bougie Pain d'Épices 180g,Bougies parfumées,Bougie classique,Signature,10.26,35.71,71.3,2023-01-01,0.97,True
+PRD-1015,Bougie Caramel au Beurre Salé 180g,Bougies parfumées,Bougie classique,Signature,8.64,46.73,81.5,2023-01-01,0.58,True
+PRD-1016,Bougie Amande Amère 180g,Bougies parfumées,Bougie classique,Signature,11.15,38.36,70.9,2023-01-01,1.01,True
+PRD-1017,Bougie Thé Vert Matcha 180g,Bougies parfumées,Bougie classique,Signature,10.69,36.59,70.8,2023-01-01,1.75,True
+PRD-1018,Bougie Eucalyptus Menthe 180g,Bougies parfumées,Bougie classique,Signature,11.6,47.15,75.4,2023-01-01,1.63,True
+PRD-1019,Bougie Agrumes de Corse 180g,Bougies parfumées,Bougie classique,Signature,10.89,46.91,76.8,2023-01-01,0.3,True
+PRD-1020,Bougie Basilic Citron 180g,Bougies parfumées,Bougie classique,Signature,9.28,34.63,73.2,2023-01-01,0.69,True
+PRD-1021,Bougie Fleur d'Oranger 400g,Bougies parfumées,Bougie grand format,Signature,15.94,63.43,74.9,2023-03-01,1.52,True
+PRD-1022,Bougie Rose de Grasse 400g,Bougies parfumées,Bougie grand format,Signature,15.78,63.62,75.2,2023-03-01,1.05,True
+PRD-1023,Bougie Pivoine Sauvage 400g,Bougies parfumées,Bougie grand format,Signature,14.7,74.04,80.1,2023-03-01,0.27,True
+PRD-1024,Bougie Jasmin d'Été 400g,Bougies parfumées,Bougie grand format,Signature,18.93,73.44,74.2,2023-03-01,0.48,True
+PRD-1025,Bougie Santal des Indes 400g,Bougies parfumées,Bougie grand format,Signature,14.03,74.31,81.1,2023-03-01,1.32,True
+PRD-1026,Bougie Cèdre du Liban 400g,Bougies parfumées,Bougie grand format,Signature,17.65,73.43,76.0,2023-03-01,0.27,True
+PRD-1027,Bougie Vétiver 400g,Bougies parfumées,Bougie grand format,Signature,15.79,60.32,73.8,2023-03-01,1.57,True
+PRD-1028,Bougie Figue de Provence 400g,Bougies parfumées,Bougie grand format,Signature,17.12,64.62,73.5,2023-03-01,0.25,True
+PRD-1029,Bougie Vanille de Madagascar 400g,Bougies parfumées,Bougie grand format,Signature,15.55,64.5,75.9,2023-03-01,1.35,True
+PRD-1030,Bougie Pain d'Épices 400g,Bougies parfumées,Bougie grand format,Signature,17.19,75.74,77.3,2023-03-01,0.93,True
+PRD-1031,Bougie Marron Glacé 180g,Bougies parfumées,Bougie saisonnière,Saisons,9.48,47.41,80.0,2023-10-01,1.41,True
+PRD-1032,Bougie Épices de Noël 180g,Bougies parfumées,Bougie saisonnière,Saisons,11.25,48.34,76.7,2023-10-01,0.96,True
+PRD-1033,Bougie Feu de Bois 180g,Bougies parfumées,Bougie saisonnière,Saisons,11.09,42.84,74.1,2023-10-01,0.19,True
+PRD-1034,Bougie Sapin du Jura 180g,Bougies parfumées,Bougie saisonnière,Saisons,9.43,36.5,74.2,2023-10-01,1.2,True
+PRD-1035,Bougie Foin Coupé 180g,Bougies parfumées,Bougie saisonnière,Saisons,10.26,44.14,76.8,2023-10-01,1.65,True
+PRD-1036,Bougie Voyage Vanille Caramel 90g,Bougies parfumées,Bougie voyage,Signature,6.5,24.0,72.9,2023-06-01,0.56,True
+PRD-1037,Diffuseur à bâtonnets Fleur d'Oranger 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,13.05,57.11,77.1,2023-02-01,0.53,True
+PRD-1038,Diffuseur à bâtonnets Rose de Grasse 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,11.38,47.8,76.2,2023-02-01,0.42,True
+PRD-1039,Diffuseur à bâtonnets Pivoine Sauvage 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.65,58.16,73.1,2023-02-01,1.2,True
+PRD-1040,Diffuseur à bâtonnets Jasmin d'Été 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.36,58.07,73.5,2023-02-01,0.46,True
+PRD-1041,Diffuseur à bâtonnets Lilas Blanc 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.46,52.79,70.7,2023-02-01,1.48,True
+PRD-1042,Diffuseur à bâtonnets Santal des Indes 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.48,48.36,68.0,2023-02-01,0.33,True
+PRD-1043,Diffuseur à bâtonnets Cèdre du Liban 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,12.14,50.54,76.0,2023-02-01,1.5,True
+PRD-1044,Diffuseur à bâtonnets Vétiver 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.3,42.14,63.7,2023-02-01,0.99,True
+PRD-1045,Diffuseur à bâtonnets Bois de Oud 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,13.09,46.44,71.8,2023-02-01,0.35,True
+PRD-1046,Diffuseur à bâtonnets Figue de Provence 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,12.69,60.86,79.1,2023-02-01,0.68,True
+PRD-1047,Diffuseur à bâtonnets Vanille de Madagascar 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,13.59,56.06,75.8,2023-02-01,0.75,True
+PRD-1048,Diffuseur à bâtonnets Pain d'Épices 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,15.86,61.25,74.1,2023-02-01,0.57,True
+PRD-1049,Diffuseur à bâtonnets Thé Vert Matcha 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,13.49,48.02,71.9,2023-02-01,0.62,True
+PRD-1050,Diffuseur à bâtonnets Eucalyptus Menthe 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,11.18,54.19,79.4,2023-02-01,0.98,True
+PRD-1051,Diffuseur à bâtonnets Agrumes de Corse 200ml,Diffuseurs,Diffuseur bâtonnets,Signature,11.26,47.57,76.3,2023-02-01,1.65,True
+PRD-1052,Recharge diffuseur Fleur d'Oranger 200ml,Diffuseurs,Recharge,Signature,7.72,29.45,73.8,2023-04-01,0.96,True
+PRD-1053,Recharge diffuseur Rose de Grasse 200ml,Diffuseurs,Recharge,Signature,9.96,30.42,67.3,2023-04-01,1.26,True
+PRD-1054,Recharge diffuseur Pivoine Sauvage 200ml,Diffuseurs,Recharge,Signature,9.28,30.38,69.5,2023-04-01,1.35,True
+PRD-1055,Recharge diffuseur Santal des Indes 200ml,Diffuseurs,Recharge,Signature,8.1,34.32,76.4,2023-04-01,1.2,True
+PRD-1056,Recharge diffuseur Cèdre du Liban 200ml,Diffuseurs,Recharge,Signature,8.61,28.9,70.2,2023-04-01,1.53,True
+PRD-1057,Recharge diffuseur Thé Vert Matcha 200ml,Diffuseurs,Recharge,Signature,7.96,29.87,73.4,2023-04-01,0.22,True
+PRD-1058,Recharge diffuseur Eucalyptus Menthe 200ml,Diffuseurs,Recharge,Signature,8.77,34.78,74.8,2023-04-01,0.18,True
+PRD-1059,Spray d'ambiance Fleur d'Oranger 100ml,Parfums d'ambiance,Spray,Signature,7.54,28.72,73.7,2023-03-01,1.21,True
+PRD-1060,Spray d'ambiance Rose de Grasse 100ml,Parfums d'ambiance,Spray,Signature,6.52,34.29,81.0,2023-03-01,0.79,True
+PRD-1061,Spray d'ambiance Pivoine Sauvage 100ml,Parfums d'ambiance,Spray,Signature,8.81,27.65,68.1,2023-03-01,0.71,True
+PRD-1062,Spray d'ambiance Jasmin d'Été 100ml,Parfums d'ambiance,Spray,Signature,6.34,37.1,82.9,2023-03-01,1.6,True
+PRD-1063,Spray d'ambiance Santal des Indes 100ml,Parfums d'ambiance,Spray,Signature,6.77,33.92,80.0,2023-03-01,1.5,True
+PRD-1064,Spray d'ambiance Cèdre du Liban 100ml,Parfums d'ambiance,Spray,Signature,7.67,32.36,76.3,2023-03-01,0.55,True
+PRD-1065,Spray d'ambiance Vétiver 100ml,Parfums d'ambiance,Spray,Signature,6.28,36.77,82.9,2023-03-01,1.64,True
+PRD-1066,Spray d'ambiance Thé Vert Matcha 100ml,Parfums d'ambiance,Spray,Signature,7.9,30.07,73.7,2023-03-01,0.73,True
+PRD-1067,Spray d'ambiance Eucalyptus Menthe 100ml,Parfums d'ambiance,Spray,Signature,8.18,36.77,77.8,2023-03-01,1.61,True
+PRD-1068,Spray d'ambiance Agrumes de Corse 100ml,Parfums d'ambiance,Spray,Signature,8.34,33.7,75.3,2023-03-01,0.29,True
+PRD-1069,Spray d'ambiance Basilic Citron 100ml,Parfums d'ambiance,Spray,Signature,6.48,36.78,82.4,2023-03-01,1.15,True
+PRD-1070,Spray d'ambiance Marron Glacé 100ml,Parfums d'ambiance,Spray,Signature,6.03,27.22,77.8,2023-03-01,1.24,True
+PRD-1071,Spray d'ambiance Épices de Noël 100ml,Parfums d'ambiance,Spray,Signature,6.02,27.93,78.4,2023-03-01,1.06,True
+PRD-1072,Spray d'ambiance Feu de Bois 100ml,Parfums d'ambiance,Spray,Signature,8.08,33.82,76.1,2023-03-01,0.52,True
+PRD-1073,Spray d'ambiance Sapin du Jura 100ml,Parfums d'ambiance,Spray,Signature,8.14,28.85,71.8,2023-03-01,0.69,True
+PRD-1074,Savon solide Fleur d'Oranger 150g,Savons & soins,Savon solide,Signature,4.99,15.9,68.6,2023-04-01,1.55,True
+PRD-1075,Savon solide Rose de Grasse 150g,Savons & soins,Savon solide,Signature,4.82,15.41,68.7,2023-04-01,0.3,True
+PRD-1076,Savon solide Pivoine Sauvage 150g,Savons & soins,Savon solide,Signature,4.24,13.59,68.8,2023-04-01,0.55,True
+PRD-1077,Savon solide Jasmin d'Été 150g,Savons & soins,Savon solide,Signature,5.45,14.36,62.0,2023-04-01,1.62,True
+PRD-1078,Savon solide Lilas Blanc 150g,Savons & soins,Savon solide,Signature,4.76,16.77,71.6,2023-04-01,0.98,True
+PRD-1079,Savon solide Figue de Provence 150g,Savons & soins,Savon solide,Signature,4.65,14.96,68.9,2023-04-01,0.47,True
+PRD-1080,Savon solide Vanille de Madagascar 150g,Savons & soins,Savon solide,Signature,4.94,13.68,63.9,2023-04-01,0.19,True
+PRD-1081,Savon solide Pain d'Épices 150g,Savons & soins,Savon solide,Signature,4.79,13.06,63.3,2023-04-01,1.7,True
+PRD-1082,Savon solide Thé Vert Matcha 150g,Savons & soins,Savon solide,Signature,5.41,17.49,69.1,2023-04-01,0.76,True
+PRD-1083,Savon solide Eucalyptus Menthe 150g,Savons & soins,Savon solide,Signature,3.53,17.57,79.9,2023-04-01,0.86,True
+PRD-1084,Savon solide Agrumes de Corse 150g,Savons & soins,Savon solide,Signature,5.43,17.78,69.5,2023-04-01,1.56,True
+PRD-1085,Huile corps Fleur d'Oranger 100ml,Savons & soins,Huile corps,Signature,9.18,37.39,75.4,2024-01-01,1.55,True
+PRD-1086,Huile corps Rose de Grasse 100ml,Savons & soins,Huile corps,Signature,9.27,34.37,73.0,2024-01-01,1.07,True
+PRD-1087,Huile corps Pivoine Sauvage 100ml,Savons & soins,Huile corps,Signature,11.74,41.74,71.9,2024-01-01,1.09,True
+PRD-1088,Huile corps Jasmin d'Été 100ml,Savons & soins,Huile corps,Signature,8.39,40.61,79.3,2024-01-01,1.78,True
+PRD-1089,Huile corps Figue de Provence 100ml,Savons & soins,Huile corps,Signature,8.56,39.26,78.2,2024-01-01,1.6,True
+PRD-1090,Huile corps Vanille de Madagascar 100ml,Savons & soins,Huile corps,Signature,10.96,41.76,73.8,2024-01-01,1.31,True
+PRD-1091,Huile corps Pain d'Épices 100ml,Savons & soins,Huile corps,Signature,9.44,36.11,73.9,2024-01-01,1.49,True
+PRD-1092,Huile corps Thé Vert Matcha 100ml,Savons & soins,Huile corps,Signature,11.24,44.14,74.5,2024-01-01,1.66,True
+PRD-1093,Huile corps Eucalyptus Menthe 100ml,Savons & soins,Huile corps,Signature,10.05,39.02,74.2,2024-01-01,1.47,True
+PRD-1094,Brume textile Fleur d'Oranger 250ml,Linge de maison,Brume textile,Signature,7.12,29.02,75.5,2023-05-01,1.46,True
+PRD-1095,Brume textile Rose de Grasse 250ml,Linge de maison,Brume textile,Signature,7.73,25.38,69.5,2023-05-01,0.77,True
+PRD-1096,Brume textile Pivoine Sauvage 250ml,Linge de maison,Brume textile,Signature,5.73,27.78,79.4,2023-05-01,0.21,True
+PRD-1097,Brume textile Thé Vert Matcha 250ml,Linge de maison,Brume textile,Signature,6.66,27.43,75.7,2023-05-01,0.62,True
+PRD-1098,Brume textile Eucalyptus Menthe 250ml,Linge de maison,Brume textile,Signature,6.98,22.31,68.7,2023-05-01,0.21,True
+PRD-1099,Brume textile Agrumes de Corse 250ml,Linge de maison,Brume textile,Signature,7.56,25.6,70.5,2023-05-01,0.36,True
+PRD-1100,Sachet parfumé Fleur d'Oranger (x3),Linge de maison,Sachets,Signature,4.04,20.16,80.0,2023-06-01,0.51,True
+PRD-1101,Sachet parfumé Rose de Grasse (x3),Linge de maison,Sachets,Signature,4.25,14.68,71.0,2023-06-01,0.24,True
+PRD-1102,Sachet parfumé Pivoine Sauvage (x3),Linge de maison,Sachets,Signature,4.06,18.33,77.9,2023-06-01,1.2,True
+PRD-1103,Sachet parfumé Santal des Indes (x3),Linge de maison,Sachets,Signature,4.45,21.81,79.6,2023-06-01,1.0,True
+PRD-1104,Sachet parfumé Cèdre du Liban (x3),Linge de maison,Sachets,Signature,3.65,20.36,82.1,2023-06-01,0.6,True
+PRD-1105,Sachet parfumé Vétiver (x3),Linge de maison,Sachets,Signature,3.88,14.63,73.5,2023-06-01,0.19,True
+PRD-1106,Coffret Découverte Signature,Coffrets cadeaux,Coffret,Signature,28.0,95.0,70.5,2023-11-01,1.74,True
+PRD-1107,Coffret Duo Bougies 180g,Coffrets cadeaux,Coffret,Signature,22.0,78.0,71.8,2023-11-01,1.53,True
+PRD-1108,Coffret Bain & Détente,Coffrets cadeaux,Coffret,Signature,24.0,84.0,71.4,2024-05-01,1.3,True
+PRD-1109,Coffret Maison Parfumée,Coffrets cadeaux,Coffret,Signature,35.0,118.0,70.3,2024-11-01,0.82,True
+PRD-1110,Coffret Voyage Olfactif,Coffrets cadeaux,Coffret,Signature,31.0,105.0,70.5,2024-04-01,0.44,True
+PRD-1111,Coffret Fête des Mères 2024,Coffrets cadeaux,Coffret,Édition limitée,26.0,88.0,70.5,2024-04-01,0.41,True
+PRD-1112,Coffret Fête des Mères 2025,Coffrets cadeaux,Coffret,Édition limitée,27.0,92.0,70.7,2025-04-01,0.56,True
+PRD-1113,Coffret Saint-Valentin Duo,Coffrets cadeaux,Coffret,Édition limitée,21.0,72.0,70.8,2024-01-01,1.06,True
+PRD-1114,Coffret Hiver Édition Limitée,Coffrets cadeaux,Coffret,Édition limitée,38.0,135.0,71.9,2024-10-01,1.33,True
+PRD-1115,Coffret Noël Prestige 2024,Coffrets cadeaux,Coffret,Édition limitée,48.0,168.0,71.4,2024-11-01,1.24,True
+PRD-1116,Coffret Noël Prestige 2025,Coffrets cadeaux,Coffret,Édition limitée,52.0,178.0,70.8,2025-11-01,0.61,True
+PRD-1117,Coffret Découverte Mini,Coffrets cadeaux,Coffret,Signature,14.0,48.0,70.8,2023-11-01,1.73,True
+PRD-1118,Coffret Essentiels Corps,Coffrets cadeaux,Coffret,Signature,29.0,98.0,70.4,2024-09-01,1.37,True
+PRD-1119,Coffret Bienvenue Maison,Coffrets cadeaux,Coffret,Signature,32.0,108.0,70.4,2025-02-01,1.06,True
+PRD-1120,Pack Hôtellerie Signature (24 unités),B2B - Hôtellerie,Pack B2B,Hôtellerie,180.0,420.0,57.1,2023-06-01,1.16,True
+PRD-1121,Pack Bougies Salon d'Accueil (12 unités),B2B - Hôtellerie,Pack B2B,Hôtellerie,140.0,320.0,56.2,2023-09-01,0.84,True
+PRD-1122,Pack Amenities Spa (50 savons),B2B - Hôtellerie,Pack B2B,Hôtellerie,85.0,195.0,56.4,2023-09-01,0.56,True
+PRD-1123,Pack Diffuseurs Lobby (6 unités),B2B - Hôtellerie,Pack B2B,Hôtellerie,95.0,220.0,56.8,2024-03-01,0.74,True
+PRD-1124,Pack Linge Parfumé Collectivités,B2B - Hôtellerie,Pack B2B,Hôtellerie,65.0,148.0,56.1,2024-06-01,1.4,True
+PRD-1125,Pack Coffrets Corporate (20 unités),B2B - Hôtellerie,Pack B2B,Hôtellerie,540.0,1180.0,54.2,2024-10-01,0.17,True

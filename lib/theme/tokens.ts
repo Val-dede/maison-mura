@@ -1,0 +1,48 @@
+// ⭐ ZONE ÉTUDIANT L1 — couleurs & fontes. Changez ici, ça se propage partout.
+export const tokens = {
+  light: {
+    "color-brand-50": "#F5F7FB",
+    "color-brand-500": "#3B82F6",
+    "color-brand-900": "#1E3A8A",
+    "color-accent-500": "#10B981",
+    "color-danger-500": "#EF4444",
+    "color-bg": "#FFFFFF",
+    "color-bg-muted": "#F8FAFC",
+    "color-fg": "#0F172A",
+    "color-fg-muted": "#64748B",
+    "color-border": "#E2E8F0",
+  },
+  dark: {
+    "color-brand-50": "#1E293B",
+    "color-brand-500": "#60A5FA",
+    "color-brand-900": "#DBEAFE",
+    "color-accent-500": "#34D399",
+    "color-danger-500": "#F87171",
+    "color-bg": "#0B1220",
+    "color-bg-muted": "#111827",
+    "color-fg": "#F8FAFC",
+    "color-fg-muted": "#94A3B8",
+    "color-border": "#1F2937",
+  },
+  shared: {
+    "radius-sm": "4px",
+    "radius-md": "8px",
+    "radius-lg": "12px",
+    "space-xs": "4px",
+    "space-sm": "8px",
+    "space-md": "16px",
+    "space-lg": "24px",
+    "space-xl": "32px",
+    "font-sans": '"Inter", system-ui, -apple-system, sans-serif',
+  },
+  chart: {
+    palette: [
+      "#3B82F6",
+      "#10B981",
+      "#F59E0B",
+      "#EF4444",
+      "#8B5CF6",
+      "#EC4899",
+    ],
+  },
+} as const;
